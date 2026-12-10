@@ -1,0 +1,25 @@
+{
+  "name": "wherefrom",
+  "version": "1.0.0",
+  "description": "Check an MCP server's trust score and change history before you install it. By Wherefrom (getwherefrom.com).",
+  "type": "module",
+  "bin": {
+    "wherefrom": "cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "trust",
+    "security",
+    "cli"
+  ],
+  "homepage": "https://getwherefrom.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mehyar500/wherefrom-cli.git"
+  },
+  "license": "MIT"
+}
